@@ -590,4 +590,5 @@ int main(int argc, char **argv)
 
 
 ## RESULT:
-Thus the program has been executed by using unified memory. It is observed that removing memset function has given less/more_______________time.
+
+Thus, the program has been executed successfully using Unified Memory. It is observed that removing the memset() functions has resulted in less execution time (improved performance) because unnecessary memory initialization is avoided. The GPU and CPU results are verified and both arrays match
